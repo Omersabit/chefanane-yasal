@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://yasal.chefanane.com/sitemap.xml
